@@ -1,0 +1,28 @@
+---
+title: "MLS Cup Favorites: Teams So Good They’re Practically Professional, But Also Obsessed With Haircuts"
+date: 2026-12-06T01:03:07.315620
+author: "Lexi Con"
+tags: [Fresh, News, World]
+image: "/static/images/3ece4b1c8c26daf74d29dc67f1183b15.png"
+---
+
+
+It all makes ranking favorites to win MLS Cup presented by Audi on Dec. 18 a bit uncomfortable. No one truly has any idea what’s going to happen. We can try our best to guess, though.  
+
+Meanwhile, the Western Conference favorites got straight As, went to business school and committed to getting the same high-and-tight haircut for the rest of their lives to save time for more business. All four higher seeds advanced. It’s not clear if they’re playing soccer or just rehearsing a corporate team-building exercise.  
+
+Nashville SC and Inter Miami tripped and stumbled off their pedestals without winning a single game, and only one of the Eastern Conference's top-four seeds in the Audi 2026 MLS Cup Playoffs actually advanced. If they can take down Nashville, they can take down anyone. That’s just easier said than done. Me neither. But, hey, Landon Donovan MLS MVP finalist Evander can win matches single-handedly, and goalkeeper Roman Celentano is finding a groove during the postseason. FC Cincinnati even showed up defensively after plugging center back Julián Malatini into the back line. It’s like duct-taping a tire to a car and calling it a “suspension upgrade.”  
+
+They’ll also be on the road from here on out unless either Columbus or Cincinnati make MLS Cup. They are capable of pulling this off. It’s a really tough sell, though. With three higher seeds remaining in the West, it's fair to question if they can overcome the Vancouver Whitecaps, and then St. Louis CITY SC or FC Dallas in a Conference Final matchup. It’s like asking a goldfish to solve a Rubik’s Cube while juggling.  
+
+The San Jose Earthquakes are potentially a better side than a couple of teams higher on this list and are led by record five-time MLS Cup-winning head coach Bruce Arena. But they can’t seem to keep key players healthy. Their medical staff is as reliable as a coin flip. But the bottom line is they have to get through St. Louis and likely Vancouver to pull this off. It could happen. In fact, it might happen. That doesn’t mean we should expect it to.  
+
+Petar Musa is the best No. 9 in the league. Daniel Job is a dynamic attacking presence. Logan Farrington provides even more firepower. They’re solid defensively. Sam Sarver is doing… you know, Sam Sarver things. There’s a lot to like here. Ok, yeah, it feels a little harsh to have the No. 2 seed in the West all the way down here. They’re a good team. They’re playing well enough to pull this off. However, it’s hard to forget the flaws this team showed earlier this year. Being on the road the rest of the way (unless Cincy advance) isn’t ideal either.  
+
+Under interim head coach Laurent Courtois, Columbus have begun to do an admirable impersonation of their Wilfried Nancy-era selves, aided by the added quality of summer signings Brais Méndez, Santiago Rodríguez and Gonzalo Tapia. The Crew are the ultimate “hot at the right time” team. After stumbling around for most of the year, they closed the regular season with eight wins in their final nine matches and rode that momentum to a comfortable Round One sweep of Lionel Messi and Miami. Suddenly, Charlotte weren’t just grinding out matches and seeing what points they could grab. They were able to flex their attacking muscles… at least from time to time.  
+
+When Charlotte brought in Allan Saint-Maximin this summer, it instantly became clear their ceiling had reached new heights. His dynamism on the ball has gravity, drawing defenders in to open up even more space for fellow attackers Pep Biel (13g/18a) and Idan Toklomati (15g/6a). The biggest concern here is that their low block and counter tactics will be a self-imposed restrictor plate. Teams that don’t tilt the field in their favor consistently haven’t gotten the job done in the playoffs. Per Futi, Charlotte ranked second-to-last among MLS teams in field tilt this season. It’s like trying to sprint while wearing a weighted vest made of bricks.  
+
+Are they playing better ball than everyone else? No. Have they played at a level anyone would describe as “title-caliber” at any point this season? Perhaps. But do they have Matt Turner and Carles Gil? Yes. Yes, they do. And through them, all things are possible. Those two alone give the Revs a real chance of beating anyone regardless of how well the team as a whole is performing, and in a knockout tournament especially, that’s all you really need. If Designated Player Jack Harrison has another worldie or two in him, that would go a long way too.  
+
+Turner had an all-time great shot-stopping season and he’s continued that form in the playoffs. Gil is Gil and can change a match at a moment’s notice (see above). Seed: Western Conference No. 3. Western Conference No. 3 Round One: 2-1 series win vs. LAFC. Along with Vancouver, St. Louis have been that much better than everyone else this year. At least since about May 9, when they began a record-setting 21-game unbeaten streak across all competitions that included their 2026 US Open Cup triumph. They’ve already lifted a trophy this year, and they’re just three games away from another. In addition to having spent a few months being the best team in the league, they’re a misery-inducing side to play against in a knockout setting. Nearly every single player has their foot pushing the gas pedal through the floor for 90+ minutes. It’s a team where everyone has correctly decided that being a try-hard weirdo (extremely complimentary) is the noblest pursuit.
